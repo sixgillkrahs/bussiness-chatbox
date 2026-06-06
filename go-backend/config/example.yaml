@@ -1,0 +1,13 @@
+server:
+  port:
+  mode:
+database:
+  user:
+  password:
+  host:
+  dbName:
+security:
+  jwt:
+    key:
+cors:
+  frontendEndpoint:
